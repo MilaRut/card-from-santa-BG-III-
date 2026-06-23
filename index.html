@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <link href="snow.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <div id="loader" class="loader">
+    <img src="gift.png" width="500" height="500" alt="">
+  </div>
+
+  <div class="wrapper">
+    <div class="marquee">
+      <p>Друг, с Новым Годом! Твой Тайный Санта</p>
+    </div>
+    <div class="cards">
+      <div class="snow-container">
+        <span class="snow"></span>
+        <span class="snow"></span>
+        <span class="snow"></span>
+        <span class="snow"></span>
+      </div>
+      <div class="container img-0" style="opacity: 0;">
+        <img src="./img-0.png" width="256" height="380"></img>
+        <img class="hat hat-0" width="256" height="380" src="./hat-0.png" alt="">
+      </div>
+      <div class="container img-1" style="opacity: 0;">
+        <img src="./img-1.png" width="256" height="380"></img>
+        <img class="hat hat-1" width="256" height="380" src="./hat-1.png" alt="">
+      </div>
+      <div class="container img-2" style="opacity: 0;">
+        <img src="./img-2.png"></img>
+        <img class="hat hat-2" src="./hat-2.png" alt="">
+      </div>
+      <div class="container img-3" style="opacity: 0;">
+        <img src="./img-3.png"></img>
+        <img class="hat hat-3" src="./hat-3.png" alt="">
+      </div>
+      <div class="container img-4" style="opacity: 0;">
+        <img src="./img-4.png"></img>
+        <img class="hat hat-4" src="./hat-4.png" alt="">
+      </div>
+      <div class="container img-4" style="opacity: 0;">
+        <img src="./img-5.png"></img>
+        <img class="hat hat-5" src="./hat-5.png" alt="">
+      </div>
+      <div class="container img-6" style="opacity: 0;">
+        <img src="./img-6.png"></img>
+        <img class="hat hat-6" src="./hat-6.png" alt="">
+      </div>
+    </div>
+    <div class="buttons">
+      <button class="button hats-btn">Жмякай</button>
+      <button class="button play-btn" style="display: none;">Жмякай ещё</button>
+      <button class="button restart-btn" style="display: none;">Заново</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+  <script src="snow.js"></script>
+  <script>
+    new Snow();
+  </script>
+</body>
+
+</html>
